@@ -4,8 +4,6 @@
         "**/build/**": true,
         "**/dist/**": true
     },
-    "java.configuration.updateBuildConfiguration": "interactive",
-    "java.compile.nullAnalysis.mode": "automatic",
     "[java]": {
         "editor.defaultFormatter": "redhat.java"
     },
@@ -14,5 +12,8 @@
     "java.format.settings.url": "./.vscode/JME_style.xml",
     "editor.formatOnPaste": false,
     "editor.formatOnType": false,
-    "editor.formatOnSave": false
+    "editor.formatOnSave": false,
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.inlayHints.parameterNames.enabled": "none",
+    "java.compile.nullAnalysis.mode": "disabled",
 }

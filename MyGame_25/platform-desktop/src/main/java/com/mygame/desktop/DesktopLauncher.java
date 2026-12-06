@@ -25,9 +25,12 @@ public final class DesktopLauncher {
         AppSettings settings = new AppSettings(true);
         settings.setTitle("My Game");
         settings.setRenderer(AppSettings.ANGLE_GLES3);
+
+        settings.setWidth(640);
+        settings.setHeight(640);
+
         game.setSettings(settings);
         game.setShowSettings(false);
-
         game.start();
     }
 }
