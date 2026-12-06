@@ -14,5 +14,5 @@ dependencies {
     implementation("org.jmonkeyengine:jme3-networking:3.10.0-stable")
     implementation("org.jmonkeyengine:jme3-niftygui:3.10.0-stable")
 
-
+    implementation("iboxdb:iboxdb:4.14")
 }
