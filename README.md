@@ -20,7 +20,7 @@ dependencyResolutionManagement {
 }
 ```
 
-Goto Build ![build.gradle](MyGame_25/app/build.gradle.kts) to add implement
+Goto Build ![build.gradle](MyGame_25/app/build.gradle.kts) to add implementation
 
 ```java
 dependencies {
